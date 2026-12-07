@@ -42,10 +42,17 @@ Technikbegeisterter, humorvoller und ziemlich experimentierfreudiger **Lehrer f�
 
 | Projekt | Beschreibung |
 |---|---|
-| [📊 Plotoria](https://github.com/TJRSchmidbauer/Plotoria) | Interaktive Visualisierung mit JavaScript |
-| [📐 Vectronix](https://github.com/TJRSchmidbauer/Vectronix) | Vektoren zum Anfassen – direkt im Browser |
-| [🎛️ pinslim](https://github.com/TJRSchmidbauer/pinslim) | Arduino-, ESP32- & Pi-Emulator im Browser (19 Boards) |
-| [🔧 Schaltplandesigner](https://tjrschmidbauer.github.io/Vectronix/) | DER Schaltplandesigner für Lehrkräfte |
+| [📐 Vectronix](https://tjrschmidbauer.github.io/Vectronix/) | Schaltpläne nach DIN EN 60617 zeichnen, Export als SVG oder TikZ |
+| [📊 Plotoria](https://tjrschmidbauer.github.io/Plotoria/) | Funktionsplotter mit Kurvendiskussion, Wertetabellen und Messwerten |
+| [🧪 Physikwerkstatt](https://github.com/TJRSchmidbauer/Physikwerkstatt) | Experimente für den Physikunterricht der Klassen 7–10 |
+| [📷 Messblick](https://tjrschmidbauer.github.io/Messblick/) | Messwerte per Kamera erfassen, mit Graph, Fit und Messunsicherheit |
+| [👾 Bruchmonster](https://tjrschmidbauer.github.io/bruchmonster/) | Bruchrechnen für die 6. Klasse (Alpha) |
+| [♟️ SchulSchach AG](https://tjrschmidbauer.github.io/schulschachag/) | Lernplattform für Schach-AGs |
+| [🧮 TKS Lernwerkstatt](https://tjrschmidbauer.github.io/tks-course/) | Tabellenkalkulation für die Jahrgangsstufen 5–12 |
+| [📄 Papier-Generator](https://schmidbauer.io/papier-generator/) | Karo-, Linien-, Millimeter- und Notenpapier |
+| [🧊 Raumplaner](https://schmidbauer.io/raumplaner/) | Körper bauen mit Dreiseitenansicht und Kabinettperspektive |
+| [📝 Prüfungsbogen](https://schmidbauer.io/pruefungsbogen/) | Beamer-Hinweisseite für Prüfungen mit Countdown |
+| [🎛️ pinslim](https://github.com/TJRSchmidbauer/pinslim) | Arduino-, ESP32- & Pi-Emulator im Browser |
 
 ## 📬 Kontakt & Austausch
 
