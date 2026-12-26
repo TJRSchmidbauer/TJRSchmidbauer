@@ -7,6 +7,7 @@
 [![Website](https://img.shields.io/badge/🌐_Website-schmidbauer.io-F6B48F?labelColor=2E2A28&style=for-the-badge)](https://schmidbauer.io/)
 [![Portfolio](https://img.shields.io/badge/✨_Portfolio-tjrschmidbauer.github.io-E8836B?labelColor=2E2A28&style=for-the-badge)](https://tjrschmidbauer.github.io/)
 [![MakerWorld](https://img.shields.io/badge/🖨️_MakerWorld-@Schmidbauer-F6CFC6?labelColor=2E2A28&style=for-the-badge)](https://makerworld.com/de/@Schmidbauer)
+[![Printables](https://img.shields.io/badge/🧩_Printables-@TobiasSchmid-E8836B?labelColor=2E2A28&style=for-the-badge)](https://www.printables.com/@TobiasSchmid_2688231)
 
 </div>
 
